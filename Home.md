@@ -20,5 +20,5 @@ Changing the preference in the Theme Settings to fanart will change the preferen
 
 `tile > background > screenshot`
 
-The assumption behind always making tiles the first preference for game image backgrounds is that if the tile property is set for a game, then you definitely want to use it with this theme. Additionally, if you set the tile property, no logo will be displayed (even if one is set) under the assumption that any artwork set as the tile will include the logo.
+The assumption behind always making tiles the first preference for game image backgrounds is that if the tile property is set for a game, then you definitely want to use it with this theme. Additionally, if you set the tile property, no logo will be displayed (even if one is set) under the assumption that any artwork set as the tile will already include the logo.
 
